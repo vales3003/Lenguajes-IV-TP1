@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP1 - Lenguajes IV</title>
+    <!-- fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>TP1: Geolocalizacion y File API</h1>
+        
+        <!-- geolocalizacion -->
+        <div class="caja">
+            <h2>1. Ubicación actual</h2>
+            <p id="msj-geo">Cargando coordenadas...</p>
+        </div>
+
+        <!-- subir imagen -->
+        <div class="caja">
+            <h2>2. Subir imagen</h2>
+            
+            <!-- drag & drop -->
+            <div id="zona-drop" class="zona-arrastre">
+                <p>Arrastre su imagen o</p>
+                <label for="archivos" class="btn-seleccionar">Seleccionar archivo</label>
+                <input type="file" name="archivos" id="archivos" accept="image/*" class="input-oculto">
+            </div>
+            
+            <p id="msj-error" class="error"></p>
+            
+            <div id="caja-img">
+                <img id="preview" src="" alt="foto">
+                <button id="btn-eliminar">Eliminar imagen</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
